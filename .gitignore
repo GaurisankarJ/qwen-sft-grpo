@@ -1,0 +1,12 @@
+__pycache__/
+.DS_Store
+.pytest_cache/
+.env
+wandb/
+gpt/
+char_gpt/
+checkpoints/
+.ipynb_checkpoints/
+.coverage
+.ruff_cache/
+.cursor/

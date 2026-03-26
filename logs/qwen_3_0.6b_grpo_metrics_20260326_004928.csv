@@ -1,0 +1,3 @@
+step,total_steps,average_reward,average_advantage,standard_deviation_advantage,average_entropy,total_generated_tokens,average_generated_tokens,total_loss,policy_gradient_loss,clipped_policy_gradient_loss,kl_loss
+1,5,0.0,0.0,0.0,1.583977222442627,161,80.5,-0.002550966339185834,-0.0,-0.0,-0.002550966339185834
+2,5,0.0,0.0,0.0,1.3510608673095703,682,341.0,-0.008950958959758282,-0.0,-0.0,-0.008950958959758282
